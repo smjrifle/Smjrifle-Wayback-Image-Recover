@@ -1,0 +1,214 @@
+.swir-admin-wrap {
+    max-width: 900px;
+    margin: 30px auto;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+
+.swir-admin-wrap h1 {
+    font-weight: 700;
+    font-size: 2.5rem;
+    color: #1e293b;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.swir-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    margin-bottom: 24px;
+}
+
+.swir-card h2 {
+    margin-top: 0;
+    font-size: 1.5rem;
+    color: #334155;
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 15px;
+}
+
+.swir-controls {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+#swir-progress-container {
+    margin-top: 30px;
+}
+
+.swir-progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #f1f5f9;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+#swir-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #3b82f6 0%, #2563eb 100%);
+    transition: width 0.3s ease;
+}
+
+#swir-status-text {
+    font-weight: 500;
+    color: #64748b;
+    text-align: center;
+}
+
+.swir-log {
+    background: #1e293b;
+    color: #e2e8f0;
+    padding: 20px;
+    border-radius: 8px;
+    height: 300px;
+    overflow-y: auto;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    margin-top: 25px;
+}
+
+.swir-log-entry {
+    margin-bottom: 4px;
+}
+
+.swir-log-entry.success { color: #4ade80; }
+.swir-log-entry.error { color: #f87171; }
+.swir-log-entry.info { color: #60a5fa; }
+.swir-log-entry.skip { color: #94a3b8; }
+
+/* WordPress Button Overrides */
+.swir-admin-wrap .button-primary {
+    background: #2563eb !important;
+    border-color: #2563eb !important;
+    padding: 0 24px !important;
+    height: 40px !important;
+    line-height: 38px !important;
+    font-weight: 600 !important;
+    border-radius: 6px !important;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1) !important;
+}
+
+.swir-admin-wrap .button-primary:hover {
+    background: #1d4ed8 !important;
+}
+
+/* Stats */
+.swir-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.swir-stat-item {
+    background: #f8fafc;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    font-weight: 600;
+    color: #475569;
+}
+
+.swir-stat-item span {
+    display: block;
+    font-size: 1.5rem;
+    color: #1e293b;
+    margin-top: 5px;
+}
+
+/* Tabs */
+.swir-results-container {
+    margin-top: 30px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.swir-tabs {
+    display: flex;
+    background: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.swir-tab {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-weight: 600;
+    color: #64748b;
+    transition: all 0.2s;
+}
+
+.swir-tab.active {
+    background: #ffffff;
+    color: #2563eb;
+    border-bottom: 2px solid #2563eb;
+}
+
+.swir-tab-content {
+    display: none;
+    padding: 0;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.swir-tab-content.active {
+    display: block;
+}
+
+/* Result Lists */
+.swir-result-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.swir-result-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 0.9rem;
+}
+
+.swir-result-item:last-child {
+    border-bottom: none;
+}
+
+.swir-result-item .url {
+    color: #334155;
+    word-break: break-all;
+    margin-right: 15px;
+}
+
+.swir-result-item.success .url { color: #059669; }
+.swir-result-item.failed .url { color: #dc2626; }
+
+.swir-retry-btn {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 4px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.swir-retry-btn:hover {
+    background: #dc2626;
+}
+
+.swir-retry-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
